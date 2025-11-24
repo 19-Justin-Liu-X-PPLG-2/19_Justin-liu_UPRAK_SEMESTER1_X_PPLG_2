@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body{
+    background-color: rgb(39, 39, 39);
+}
+
+nav{
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 1%;
+    padding: 1%;
+    border: 5px;
+    gap: 3rem;
+    -webkit-text-fill-color: aliceblue;
+    text-transform:uppercase;
+
+    
+}
+nav{
+    text-decoration: solid;
+    color: aliceblue;
+}
+.jumbotron{
+    padding: 4%;
+    margin-top: 3%;
+    font-size: larger;
+}
+.button{
+    margin-top: 2%;
+}
+.text{
+    margin-top: 12%;
+    text-decoration:rgb(10, 10, 10);
+    text-align: center;
+    -webkit-text-fill-color: rgb(255, 255, 255);
+
+}
+.bayar{
+     color: rgb(129, 129, 129);
+     padding: 11%;
+     margin-left: 70%;
+     font-size: larger;
+     text-transform: lowercase;
+     box-sizing: border-box;
+     column-rule-color: rgb(0, 0, 0);
+     text-align: start;
+     margin-top: 2%;
+
+     
+}
+.teks{
+    color: aliceblue;
+}
+
+.text3 {
+     text-align: center;
+     box-sizing:content-box;
+     padding: 2%;
+     margin-bottom: 6%;
+     font-size: larger;
+
+
+}    
+.oh{
+    -webkit-text-fill-color: white;
+    box-sizing: content-box;
+    contain: content;
+    padding: 3%;
+    margin-top: 7%;
+    border-style:solid;
+    width: 292px;
+    font-size: larger;
+    Border-color: rgb(39,39,39);   
+    text-align: left; 
+    background-color: rgb(53, 53, 53);
+    
+}
+.g{
+      -webkit-text-fill-color: white;
+    box-sizing: content-box;
+    contain: content;
+    padding: 3%;
+    margin-top: 1%;
+    border-style:solid;
+    width: 292px;
+    font-size: larger;
+    Border-color: rgb(39,39,39);
+    text-align: left;
+    background-color: rgb(53, 53, 53);
+}
+.Sa{
+      -webkit-text-fill-color: white;
+    box-sizing: content-box;
+    contain: content;
+    padding: 3%;
+    margin-top: 1%;
+    border-style:solid;
+    width: 292px;
+    font-size: larger;
+    border-color: rgb(39,39,39);
+    text-align: left;
+    background-color: rgb(53, 53, 53);
+}
+footer{
+    -webkit-text-fill-color: white;
+    border-style: solid;
+    Border-color: rgb(39,39,39);
+    font-size: x-large;
+    width: 290px ;
+    
+
+}
+li{
+    padding: 3%;
+    margin-bottom: 15px;
+    margin-left: 2%;
+    margin-top: 2%;
+}
